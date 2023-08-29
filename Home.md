@@ -12,3 +12,8 @@ Communities Leveraging `shinyLP`:
    2. https://github.com/Improvement-Service/CPOP/blob/master/global.R
    3. https://www.improvementservice.org.uk/products-and-services/performance-management-and-benchmarking/community-planning-outcomes-profile
 
+3.  European Health Data & Evidence Network (EHDEN)
+   1. https://www.ehden.eu/
+   2. https://github.com/EHDEN/ShinyLandingPage/blob/master/ui.R
+ 
+
